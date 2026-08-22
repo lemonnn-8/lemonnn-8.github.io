@@ -1,520 +1,436 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <title>Anand Kumar Panigrahi - Backend Engineer</title>
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Experienced Backend Engineer with 5+ years in API development, microservices, and cloud solutions. Specializing in Go, Node.js, and scalable system architecture.">
-    
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="fonts/icomoon/style.css">
+<head>
+  <meta charset="utf-8">
+  <title>Anand Kumar Panigrahi — Contract Backend Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta name="description" content="Anand Kumar Panigrahi — contract backend engineer. Production APIs, microservices, and migrations in Go, Node.js, NestJS, PostgreSQL, Kubernetes, AWS, and Google Cloud. Available for remote contract work.">
+  <meta name="theme-color" content="#0a0d0c">
 
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/jquery-ui.css">
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anand Kumar Panigrahi — Contract Backend Engineer">
+  <meta property="og:description" content="Production APIs, microservices, and migrations in Go, Node.js, NestJS, PostgreSQL, Kubernetes, AWS, and Google Cloud. Available for remote contract work.">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anand Kumar Panigrahi — Contract Backend Engineer">
+  <meta name="twitter:description" content="Contract backend engineer. Go, Node.js, NestJS, PostgreSQL, Kubernetes, AWS, GCP.">
 
-    <link rel="stylesheet" href="css/jquery.fancybox.min.css">
-    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
-    <link rel="stylesheet" href="fonts/flaticon/font/flaticon.css">
-    <link rel="stylesheet" href="css/aos.css">
-    <link rel="stylesheet" href="css/style.css">
-    
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-  
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%230a0d0c'/%3E%3Ctext x='50' y='68' font-family='monospace' font-size='54' font-weight='700' fill='%233ddc97' text-anchor='middle'%3E&gt;_%3C/text%3E%3C/svg%3E">
+  <link rel="alternate icon" href="/favicon.ico">
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
 
-  <div class="site-wrap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-    <div class="site-mobile-menu site-navbar-target">
-      <div class="site-mobile-menu-header">
-        <div class="site-mobile-menu-close mt-3">
-          <span class="icon-close2 js-menu-toggle"></span>
-        </div>
+  <div class="crt-overlay" aria-hidden="true"></div>
+
+  <div class="term-shell">
+
+    <header class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
       </div>
-      <div class="site-mobile-menu-body">
-        <ul class="site-nav-wrap">
-          <li><a href="#about-section" class="nav-link">About</a></li>
-          <li><a href="#experience-section" class="nav-link">Experience</a></li>
-          <li><a href="#projects-section" class="nav-link">Projects</a></li>
-          <li><a href="#contact-section" class="nav-link">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-   
-    <header class="site-navbar py-3 js-sticky-header site-navbar-target" role="banner">
-      <div class="container-fluid">
-        <div class="row align-items-center justify-content-between">
-          
-          <div class="col-auto">
-            <div class="site-logo">
-              <a href="#home-section" class="logo-text">
-                <span class="logo-main">AKP</span>
-                <span class="logo-sub">Portfolio</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="col-auto d-none d-lg-block">
-            <nav class="site-navigation" role="navigation">
-              <ul class="site-menu main-menu js-clone-nav d-flex align-items-center">
-                <li><a href="#about-section" class="nav-link">About</a></li>
-                <li><a href="#experience-section" class="nav-link">Experience</a></li>
-                <li><a href="#projects-section" class="nav-link">Projects</a></li>
-                <li><a href="#contact-section" class="nav-link">Contact</a></li>
-              </ul>
-            </nav>
-          </div>
-
-          <div class="col-auto d-lg-none">
-            <a href="#" class="site-menu-toggle js-menu-toggle">
-              <span class="icon-menu"></span>
-            </a>
-          </div>
-
-        </div>
-      </div>
+      <div class="term-titlebar-label">anand@panigrahi — zsh — 120×32</div>
+      <div class="term-clock" id="term-clock" aria-hidden="true">--:--:--</div>
     </header>
 
+    <nav class="term-nav" aria-label="Primary">
+      <a href="#top" class="brand">anand<span class="brand-at">@</span>panigrahi<span class="cursor-static">_</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-links">
+        <span>menu</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">[about]</a></li>
+        <li><a href="#experience" class="nav-link">[experience]</a></li>
+        <li><a href="#projects" class="nav-link">[projects]</a></li>
+        <li><a href="#skills" class="nav-link">[skills]</a></li>
+        <li><a href="#services" class="nav-link">[services]</a></li>
+        <li><a href="#contact" class="nav-link">[contact]</a></li>
+      </ul>
+    </nav>
 
-    <div class="hero-section" id="home-section">
-      <div class="hero-background"></div>
-      <div class="container">
-        <div class="row align-items-center min-vh-100">
-          <div class="col-lg-6">
-            <div class="hero-content" data-aos="fade-up">
-              <div class="greeting">Hello, I'm</div>
-              <h1 class="hero-title">
-                <span class="highlight">Anand Kumar Panigrahi</span>
-              </h1>
-              <div class="hero-subtitle">
-                <span class="typing-text">Backend Engineer</span>
-                <span class="cursor">|</span>
-              </div>
-              <p class="hero-description">
-                Experienced Backend Engineer with 5+ years building scalable APIs, microservices, and cloud solutions. Specializing in Go, Node.js, and system architecture.
-              </p>
-              <div class="hero-stats">
-                <div class="stat-item">
-                  <span class="stat-number">5+</span>
-                  <span class="stat-label">Years Experience</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">20M+</span>
-                  <span class="stat-label">Requests Handled</span>
-                </div>
-                <div class="stat-item">
-                  <span class="stat-number">10K+</span>
-                  <span class="stat-label">Concurrent Users</span>
-                </div>
-              </div>
-              <div class="hero-buttons">
-                <a href="#projects-section" class="btn btn-primary">View My Work</a>
-                <a href="mailto:anand.fmwork@gmail.com" class="btn btn-outline">Get In Touch</a>
-              </div>
-            </div>
+    <main id="top">
+
+      <!-- HERO -->
+      <section class="section hero" id="hero">
+        <p class="prompt-line">
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">whoami --verbose</span>
+        </p>
+
+        <div class="hero-output" id="hero-output" aria-live="polite">
+          <h1 class="hero-name" id="type-name"></h1>
+          <p class="hero-role" id="type-role"></p>
+          <p class="hero-status"><span class="status-dot"></span><span id="type-status"></span></p>
+        </div>
+
+        <p class="hero-desc" data-reveal>
+          Backend engineer with 6+ years building and operating production systems across Go, Node.js, NestJS, PostgreSQL, Kubernetes, AWS, and Google Cloud. I work best with product teams and founders who need someone who ships fast, makes sound technical calls, and owns delivery from spec to rollout.
+        </p>
+
+        <div class="hero-tags" data-reveal>
+          <span class="tag">go</span><span class="tag">node.js</span><span class="tag">nestjs</span><span class="tag">postgresql</span><span class="tag">kubernetes</span><span class="tag">aws</span><span class="tag">gcp</span>
+        </div>
+
+        <div class="hero-actions" data-reveal>
+          <a href="mailto:anand.fmwork@gmail.com" class="btn btn-solid">[ ./hire-me.sh ]</a>
+          <a href="./anand_panigrahi_resume.pdf" target="_blank" rel="noopener" class="btn">[ cat resume.pdf ]</a>
+          <a href="https://github.com/anand-panigrahi" target="_blank" rel="noopener" class="btn">[ git clone github ]</a>
+        </div>
+
+        <div class="stat-row" data-reveal>
+          <div class="stat-box">
+            <span class="stat-num">20M</span>
+            <span class="stat-label">Shopify requests migrated PHP → Go</span>
           </div>
-          <div class="col-lg-6">
-            <div class="hero-visual" data-aos="fade-left">
-              <div class="code-window">
-                <div class="window-header">
-                  <div class="window-controls">
-                    <span class="control close"></span>
-                    <span class="control minimize"></span>
-                    <span class="control maximize"></span>
-                  </div>
-                  <div class="window-title">backend.go</div>
-                </div>
-                <div class="window-content">
-                  <div class="code-line">
-                    <span class="keyword">package</span> <span class="identifier">main</span>
-                  </div>
-                  <div class="code-line">
-                    <span class="keyword">import</span> <span class="string">"fmt"</span>
-                  </div>
-                  <div class="code-line">
-                    <span class="keyword">func</span> <span class="function">main</span>() {
-                  </div>
-                  <div class="code-line indent">
-                    <span class="function">fmt</span>.<span class="function">Println</span>(<span class="string">"Building scalable APIs..."</span>)
-                  </div>
-                  <div class="code-line">}</div>
-                </div>
-              </div>
-            </div>
+          <div class="stat-box">
+            <span class="stat-num">10K+</span>
+            <span class="stat-label">concurrent users served in production</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">0</span>
+            <span class="stat-label">downtime across 12 weeks of live season ops</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">6+</span>
+            <span class="stat-label">years shipping backend systems</span>
           </div>
         </div>
-      </div>
-    </div>  
 
-    
+        <!-- interactive mini terminal -->
+        <div class="mini-term" data-reveal>
+          <p class="mini-term-hint"># try it — type <b>help</b> and press enter</p>
+          <div class="mini-term-log" id="mini-term-log"></div>
+          <p class="prompt-line mini-term-input-line">
+            <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+            <input type="text" id="mini-term-input" class="mini-term-input" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input">
+          </p>
+        </div>
+      </section>
 
-    
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <p class="section-kicker" data-reveal>// 01 — about</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">cat about.md</span>
+        </p>
 
-    <div class="site-section" id="about-section">
-      <div class="container">
-        <div class="row ">
-          <div class="col-lg-6">
-            <div class="about-content" data-aos="fade-right">
-              <h2 class="section-title">About Me</h2>
-              <p class="about-description">
-                I'm a seasoned Backend Engineer with over 5 years of experience crafting and optimizing APIs and microservices. Currently at DeepUp GmbH, I specialize in building high-performance backend services in Go and migrating systems for improved performance.
-              </p>
-              <div class="about-highlights">
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <span class="icon-code"></span>
-                  </div>
-                  <div class="highlight-content">
-                    <h4>Performance Optimization</h4>
-                    <p>Reduced API response times from 1500ms to 800ms for 20M+ Shopify requests</p>
-                  </div>
-                </div>
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <span class="icon-cloud"></span>
-                  </div>
-                  <div class="highlight-content">
-                    <h4>Scalable Architecture</h4>
-                    <p>Built systems handling 10,000+ concurrent users with zero downtime</p>
-                  </div>
-                </div>
-                <div class="highlight-item">
-                  <div class="highlight-icon">
-                    <span class="icon-users"></span>
-                  </div>
-                  <div class="highlight-content">
-                    <h4>Team Leadership</h4>
-                    <p>Led teams of 2-3 developers in delivering critical business solutions</p>
-                  </div>
-                </div>
-              </div>
+        <div class="term-box" data-reveal>
+          <p class="md-h">## A backend engineer who can plug into a team and start producing quickly</p>
+          <p>I have spent the last 6+ years building APIs and microservices for product teams in sports, healthcare AI, ecommerce, and compliance. My value is not just writing code — I translate business requirements into stable backend systems, work well with product and customer teams, and keep delivery moving without creating operational debt.</p>
+          <p>For contract clients that means someone who can work independently, communicate clearly, and make progress in ambiguous environments. I have delivered as a solo engineer, led small teams, contributed to open source, and worked directly with stakeholders while requirements were still taking shape.</p>
+        </div>
+
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">cat positioning.yaml</span>
+        </p>
+        <div class="term-box code-box" data-reveal>
+<pre><code><span class="y-key">core_focus</span>: <span class="y-str">production APIs, microservices, migrations, backend reliability</span>
+<span class="y-key">working_style</span>: <span class="y-str">hands-on, low-ego, delivery-oriented, comfortable with TDD</span>
+<span class="y-key">typical_environments</span>: <span class="y-str">remote teams, startup products, consulting engagements</span>
+<span class="y-key">location</span>: <span class="y-str">New Delhi, India (remote-first)</span>
+<span class="y-key">availability</span>: <span class="y-str">open to contract &amp; consulting work</span></code></pre>
+        </div>
+
+        <div class="log-grid">
+          <div class="log-card" data-reveal>
+            <span class="log-tag">[01]</span>
+            <h3>Performance under pressure</h3>
+            <p>Migrated Shopify-facing workloads from PHP to Go, cutting request time from 1500ms to 800ms across 20M requests.</p>
+          </div>
+          <div class="log-card" data-reveal>
+            <span class="log-tag">[02]</span>
+            <h3>Reliable launch ownership</h3>
+            <p>Led roster management delivery for the ELF Football League and supported season operations with zero downtime across 12 weeks.</p>
+          </div>
+          <div class="log-card" data-reveal>
+            <span class="log-tag">[03]</span>
+            <h3>Fast onboarding, low supervision</h3>
+            <p>Shipped across multiple products as a solo engineer, small-team lead, and consultant working directly with stakeholders.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section" id="experience">
+        <p class="section-kicker" data-reveal>// 02 — experience</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">git log --stat --reverse career</span>
+        </p>
+
+        <div class="commit-stack">
+          <article class="commit-card" data-reveal>
+            <p class="commit-line"><span class="commit-label">commit</span> <span class="commit-hash">deepup-gmbh</span> <span class="commit-tag">contract</span></p>
+            <p class="commit-line"><span class="commit-label">Author:</span> Anand Kumar Panigrahi &lt;anand.fmwork@gmail.com&gt;</p>
+            <p class="commit-line"><span class="commit-label">Date:</span>&nbsp;&nbsp;&nbsp;Nov 2024 — Present</p>
+            <p class="commit-line"><span class="commit-label">Role:</span>&nbsp;&nbsp;&nbsp;Software Engineer, Bonn, Germany (remote from India)</p>
+            <div class="commit-body">
+              <p>DeepUp builds a handheld 3D scanning platform that lets civil engineering crews document underground utility and telecom network installations — its platform has been used to digitize 20,000+ km of networks. I work as a contract engineer within an 8-person backend team handling backend services and database infrastructure.</p>
+              <ul>
+                <li>Migrating DeepUp's core platform from Kotlin to Go, and building new product features directly in Go</li>
+                <li>Worked with 2 other engineers to migrate the org's entire user management, RBAC, and project APIs — ~4,000 users, ~2,200 projects, 330 organizations</li>
+                <li>Manage Kubernetes deployments with canary rollout strategies</li>
+                <li>Collaborate with a distributed team across Germany using TDD from concept to production</li>
+              </ul>
             </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="about-visual" data-aos="fade-left">
-              <div class="profile-card">
-                <div class="profile-image">
-                  <div class="image-placeholder">
-                    <span class="initials">AK</span>
-                  </div>
-                </div>
-                <div class="profile-info">
-                  <h3>Anand Kumar Panigrahi</h3>
-                  <p class="profile-title">Backend Engineer</p>
-                  <div class="profile-location">
-                    <span class="icon-map-marker"></span>
-                    New Delhi, India
-                  </div>
-                  <div class="profile-contact">
-                    <a href="mailto:anand.fmwork@gmail.com" class="contact-item">
-                      <span class="icon-envelope"></span>
-                      anand.fmwork@gmail.com
-                    </a>
-                    <a href="tel:+919560632752" class="contact-item">
-                      <span class="icon-phone"></span>
-                      +91 9560632752
-                    </a>
-                  </div>
-                </div>
-              </div>
+          </article>
+
+          <article class="commit-card" data-reveal>
+            <p class="commit-line"><span class="commit-label">commit</span> <span class="commit-hash">scaletech-solutions</span></p>
+            <p class="commit-line"><span class="commit-label">Author:</span> Anand Kumar Panigrahi &lt;anand.fmwork@gmail.com&gt;</p>
+            <p class="commit-line"><span class="commit-label">Date:</span>&nbsp;&nbsp;&nbsp;Sept 2020 — Nov 2024</p>
+            <p class="commit-line"><span class="commit-label">Role:</span>&nbsp;&nbsp;&nbsp;Sr. Software Engineer</p>
+            <div class="commit-body">
+              <p>Delivered backend systems across sports, AI, auth, and ecommerce projects while moving between solo execution and team leadership.</p>
+              <ul>
+                <li>Spearheaded the Next Edge Sports platform in NestJS and PostgreSQL</li>
+                <li>Built the mysanta.ai backend with Node.js, PostgreSQL, and Google Sheets integration for analytics</li>
+                <li>Handled traffic of around 10,000 concurrent users during Christmas on mysanta.ai</li>
+                <li>Led 3 developers building season-critical roster management for the ELF Football League</li>
+                <li>Worked on Authorizer in Go and helped improve its deployment model</li>
+                <li>Migrated Simprosys Shopify workloads from PHP to Go and improved response time</li>
+                <li>Built backend systems in Go for Alignmt AI</li>
+              </ul>
             </div>
-          </div>
-<!--          <div class="col-lg-4 order-1 order-lg-2 mb-4 mb-lg-0">-->
-<!--            <div class="bg-light pt-5">-->
-<!--            <img src="images/face.png" alt="Image" class="img-fluid">-->
-<!--            </div>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 order-2 order-lg-1">-->
-<!--            <p>I'm a Software Engineer with a passion for creating innovative software solutions that solve real-world problems. My journey started with web development and has evolved into designing and building complex systems. With a keen interest in machine learning, big data, and software engineering, I’m always seeking new challenges and pushing the boundaries of what’s possible in tech. I take pride in delivering high-quality products that have a meaningful impact.</p>-->
-<!--          </div>-->
-<!--          <div class="col-lg-4 order-3 order-lg-3">-->
-<!--            <p>Outside of work, I have a wide range of interests. I’m an avid gamer, enjoying competitive strategy games and first-person shooters that challenge my problem-solving skills. Football is another passion, especially as data and analytics continue to reshape the sport. I also have a deep love for history, where I enjoy learning about the past and how it shapes the present. My free time is often spent working on DIY projects, tinkering with cars, and experimenting with new recipes in the kitchen. Every day, I push myself to learn something new, whether it’s diving into technology, exploring historical facts, or mastering a new skill in my hobbies.</p>-->
-<!--          </div>-->
-          
-        </div>
-      </div>
-    </div>
+          </article>
 
-    <div class="site-section experience-section" id="experience-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h2 class="section-title text-center">Professional Experience</h2>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <div class="timeline">
-              <div class="timeline-item" data-aos="fade-up">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                  <div class="timeline-header">
-                    <h3>Software Engineer</h3>
-                    <span class="company">DeepUp GmbH</span>
-                    <span class="duration">Nov 2024 – Present</span>
-                  </div>
-                  <p class="timeline-description">
-                    Building backend services in Go, migrating existing Kotlin services for improved performance and maintainability. Managing Kubernetes deployments with canary strategies to ensure safe and incremental rollouts.
-                  </p>
-                  <ul class="timeline-achievements">
-                    <li>Design and deliver solutions using TDD with cross-functional teams</li>
-                    <li>Manage Kubernetes deployments with canary strategies</li>
-                    <li>Migrate Kotlin services to Go for improved performance</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="timeline-item" data-aos="fade-up">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                  <div class="timeline-header">
-                    <h3>Sr. Software Engineer</h3>
-                    <span class="company">Scaletech Solutions</span>
-                    <span class="duration">Sept 2020 – Nov 2024</span>
-                  </div>
-                  <p class="timeline-description">
-                    Led multiple high-impact projects including soccer platform development, AI-powered analytics platform, and roster management system for ELF Football League.
-                  </p>
-                  <ul class="timeline-achievements">
-                    <li>Developed soccer platform using NestJS and PostgreSQL</li>
-                    <li>Built mysanta.ai backend handling 10,000+ concurrent users</li>
-                    <li>Led team of 3 developers for ELF Football League with zero downtime</li>
-                    <li>Optimized API response times from 1500ms to 800ms for 20M+ requests</li>
-                  </ul>
-                </div>
-              </div>
-
-              <div class="timeline-item" data-aos="fade-up">
-                <div class="timeline-marker"></div>
-                <div class="timeline-content">
-                  <div class="timeline-header">
-                    <h3>Sr. Consultant</h3>
-                    <span class="company">Greymeter Pvt. Ltd.</span>
-                    <span class="duration">Mar 2022 – May 2023</span>
-                  </div>
-                  <p class="timeline-description">
-                    Engineered a cutting-edge compliance automation tool for manufacturing firms, utilizing NestJS and PostgreSQL with automated compliance triggering based on frequency.
-                  </p>
-                  <ul class="timeline-achievements">
-                    <li>Designed and developed compliance automation tool</li>
-                    <li>Collaborated with stakeholders for requirement alignment</li>
-                    <li>Implemented automated compliance triggering system</li>
-                  </ul>
-                </div>
-              </div>
+          <article class="commit-card" data-reveal>
+            <p class="commit-line"><span class="commit-label">commit</span> <span class="commit-hash">greymeter-pvt-ltd</span></p>
+            <p class="commit-line"><span class="commit-label">Author:</span> Anand Kumar Panigrahi &lt;anand.fmwork@gmail.com&gt;</p>
+            <p class="commit-line"><span class="commit-label">Date:</span>&nbsp;&nbsp;&nbsp;Mar 2022 — May 2023</p>
+            <p class="commit-line"><span class="commit-label">Role:</span>&nbsp;&nbsp;&nbsp;Sr. Consultation</p>
+            <div class="commit-body">
+              <p>Designed and developed a compliance automation system for manufacturing firms in a direct stakeholder-facing consulting role.</p>
+              <ul>
+                <li>Built the system with NestJS and PostgreSQL</li>
+                <li>Implemented frequency-based compliance triggering and user assignment</li>
+                <li>Owned the design and development end to end</li>
+                <li>Worked directly with stakeholders to keep delivery aligned with requirements</li>
+              </ul>
             </div>
-          </div>
+          </article>
         </div>
-      </div>
-    </div>
+      </section>
 
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <p class="section-kicker" data-reveal>// 03 — projects</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">ls -la ~/projects</span>
+        </p>
 
-
-    <div class="site-section projects-section" id="projects-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h2 class="section-title text-center">Featured Projects</h2>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="project-card" data-aos="fade-up">
-              <div class="project-image">
-                <div class="project-overlay">
-                  <div class="project-links">
-                    <a href="https://alignmt.ai" target="_blank" class="project-link">
-                      <span class="icon-external-link"></span>
-                    </a>
-                  </div>
-                </div>
-                <div class="project-placeholder">
-                  <span class="project-icon">AI</span>
-                </div>
-              </div>
-              <div class="project-content">
-                <h3>Alignmt AI</h3>
-                <p>Healthcare AI compliance automation platform built with Golang. Streamlines quality reporting and automates compliance processes.</p>
-                <div class="project-tech">
-                  <span class="tech-tag">Golang</span>
-                  <span class="tech-tag">PostgreSQL</span>
-                  <span class="tech-tag">AWS</span>
-                </div>
-              </div>
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  deepup-gmbh/</span>
+              <span class="project-link project-link-static">current · contract</span>
             </div>
-          </div>
+            <p class="project-type"># underground infrastructure tech · Kotlin → Go</p>
+            <p>Contract backend engineer migrating a 3D-scanning documentation platform from Kotlin to Go, including a full user management and RBAC rebuild.</p>
+            <ul>
+              <li>Migrated user, RBAC, and project APIs covering ~4,000 users across 330 organizations</li>
+              <li>Building new platform features directly in Go, within an 8-person backend team</li>
+            </ul>
+            <div class="tag-row"><span class="tag">go</span><span class="tag">kotlin</span><span class="tag">kubernetes</span></div>
+          </article>
 
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="project-card" data-aos="fade-up" data-aos-delay="100">
-              <div class="project-image">
-                <div class="project-overlay">
-                  <div class="project-links">
-                    <a href="https://europeanleague.football/" target="_blank" class="project-link">
-                      <span class="icon-external-link"></span>
-                    </a>
-                  </div>
-                </div>
-                <div class="project-placeholder">
-                  <span class="project-icon">⚽</span>
-                </div>
-              </div>
-              <div class="project-content">
-                <h3>ELF Football League</h3>
-                <p>Roster management system for ELF Football League. Led a team of 3 developers with zero downtime during the season.</p>
-                <div class="project-tech">
-                  <span class="tech-tag">NestJS</span>
-                  <span class="tech-tag">PostgreSQL</span>
-                  <span class="tech-tag">Team Leadership</span>
-                </div>
-              </div>
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  alignmt-ai/</span>
+              <a href="https://www.alignmt.ai/" target="_blank" rel="noopener" class="project-link">open →</a>
             </div>
-          </div>
+            <p class="project-type"># healthcare AI · compliance automation</p>
+            <p>Built backend systems in Go for a healthcare AI product focused on compliance automation and quality reporting.</p>
+            <ul>
+              <li>Designed backend functionality around compliance-heavy workflows</li>
+              <li>Worked in Go with production-minded delivery practices</li>
+              <li>Supported a product where accuracy and maintainability matter</li>
+            </ul>
+            <div class="tag-row"><span class="tag">go</span><span class="tag">postgresql</span><span class="tag">aws</span></div>
+          </article>
 
-          <div class="col-lg-4 col-md-6 mb-4">
-            <div class="project-card" data-aos="fade-up" data-aos-delay="200">
-              <div class="project-image">
-                <div class="project-overlay">
-                  <div class="project-links">
-                    <a href="https://github.com/authorizerdev/authorizer" target="_blank" class="project-link">
-                      <span class="icon-github"></span>
-                    </a>
-                  </div>
-                </div>
-                <div class="project-placeholder">
-                  <span class="project-icon">🔐</span>
-                </div>
-              </div>
-              <div class="project-content">
-                <h3>Authorizer</h3>
-                <p>Open-source authentication solution with single-click deployment. Pivoted from Kubernetes to Railway for cost-effective deployment.</p>
-                <div class="project-tech">
-                  <span class="tech-tag">Golang</span>
-                  <span class="tech-tag">Open Source</span>
-                  <span class="tech-tag">Railway</span>
-                </div>
-              </div>
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  next-edge-sports/</span>
+              <a href="https://nextedgesports.com/" target="_blank" rel="noopener" class="project-link">open →</a>
             </div>
-          </div>
+            <p class="project-type"># sports platform · ELF Football League</p>
+            <p>Built a NestJS and PostgreSQL sports platform, then led roster management delivery for the ELF Football League.</p>
+            <ul>
+              <li>Started as the sole developer, later scaled delivery with a team of 2</li>
+              <li>Led a team of 3 developers for season-critical roster management</li>
+              <li>Maintained zero downtime over 12 weeks of live season operations</li>
+            </ul>
+            <div class="tag-row"><span class="tag">nestjs</span><span class="tag">postgresql</span><span class="tag">leadership</span></div>
+          </article>
 
-        </div>
-      </div>
-    </div>
-
-    <div class="site-section contact-section" id="contact-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-12">
-            <h2 class="section-title text-center">Let's Work Together</h2>
-            <p class="contact-subtitle text-center">Ready to build something amazing? Let's discuss your next project.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <div class="contact-content">
-              <div class="row">
-                <div class="col-md-6">
-                  <div class="contact-info">
-                    <h3>Get In Touch</h3>
-                    <p>I'm always interested in new opportunities and exciting projects. Whether you need backend development, API design, or system architecture, let's talk!</p>
-                    
-                    <div class="contact-details">
-                      <div class="contact-item">
-                        <span class="contact-icon">
-                          <span class="icon-envelope"></span>
-                        </span>
-                        <div class="contact-text">
-                          <h4>Email</h4>
-                          <a href="mailto:anand.fmwork@gmail.com">anand.fmwork@gmail.com</a>
-                        </div>
-                      </div>
-                      
-                      <div class="contact-item">
-                        <span class="contact-icon">
-                          <span class="icon-phone"></span>
-                        </span>
-                        <div class="contact-text">
-                          <h4>Phone</h4>
-                          <a href="tel:+919560632752">+91 9560632752</a>
-                        </div>
-                      </div>
-                      
-                      <div class="contact-item">
-                        <span class="contact-icon">
-                          <span class="icon-map-marker"></span>
-                        </span>
-                        <div class="contact-text">
-                          <h4>Location</h4>
-                          <span>New Delhi, India</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div class="col-md-6">
-                  <div class="contact-cta">
-                    <h3>Ready to Start?</h3>
-                    <p>Let's discuss how I can help bring your ideas to life with robust, scalable backend solutions.</p>
-                    
-                    <div class="cta-buttons">
-                      <a href="mailto:anand.fmwork@gmail.com" class="btn btn-primary">Send Email</a>
-                      <a href="https://drive.google.com/file/d/1uCIC468iO3yMiqsrD_OggAoD7CE2VT4A/view?usp=sharing" target="_blank" class="btn btn-outline">Download Resume</a>
-                    </div>
-                    
-                    <div class="social-links">
-                      <h4>Connect With Me</h4>
-                      <div class="social-icons">
-                        <a href="https://github.com/lemonnn-8" target="_blank" class="social-icon">
-                          <span class="icon-github"></span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/anankr/" target="_blank" class="social-icon">
-                          <span class="icon-linkedin"></span>
-                        </a>
-                        <a href="https://t.me/+919560632752" target="_blank" class="social-icon">
-                          <span class="icon-telegram"></span>
-                        </a>
-                        <a href="https://wa.me/qr/T7OGH4ZJ2A7DH1" target="_blank" class="social-icon">
-                          <span class="icon-whatsapp"></span>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  authorizer/</span>
+              <a href="https://github.com/authorizerdev/authorizer/" target="_blank" rel="noopener" class="project-link">open →</a>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
+            <p class="project-type"># open source · authentication</p>
+            <p>Contributed to a Go-based open-source authentication product focused on simpler deployment and adoption.</p>
+            <ul>
+              <li>Built single-click deployment support</li>
+              <li>Helped pivot deployment strategy from Kubernetes to Railway</li>
+              <li>Improved the path to a more cost-effective silent beta</li>
+            </ul>
+            <div class="tag-row"><span class="tag">go</span><span class="tag">railway</span><span class="tag">open-source</span></div>
+          </article>
 
-    <footer class="site-footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-12 text-center">
-            <p>&copy; 2024 Anand Kumar Panigrahi. All rights reserved. Built with passion for backend excellence.</p>
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  simprosys-migration/</span>
+              <span class="project-link project-link-static">internal</span>
+            </div>
+            <p class="project-type"># ecommerce · Shopify performance</p>
+            <p>Migrated an existing PHP solution to Go for a system processing 20M Shopify requests.</p>
+            <ul>
+              <li>Moved the workload into Go for better runtime performance</li>
+              <li>Reduced per-request time from 1500ms to 800ms</li>
+              <li>Delivered measurable gains on a large request volume</li>
+            </ul>
+            <div class="tag-row"><span class="tag">go</span><span class="tag">migration</span><span class="tag">performance</span></div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <div class="project-head">
+              <span class="project-dir">drwxr-xr-x  greymeter-compliance/</span>
+              <span class="project-link project-link-static">internal</span>
+            </div>
+            <p class="project-type"># manufacturing · compliance automation</p>
+            <p>Designed and built a compliance tracking system for manufacturing firms in a direct stakeholder-facing consulting role at Greymeter Pvt. Ltd.</p>
+            <ul>
+              <li>Built the system with NestJS and PostgreSQL</li>
+              <li>Implemented frequency-based compliance triggering and automatic user assignment</li>
+              <li>Owned design and development end to end, working directly with stakeholders</li>
+            </ul>
+            <div class="tag-row"><span class="tag">nestjs</span><span class="tag">postgresql</span><span class="tag">compliance</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <p class="section-kicker" data-reveal>// 04 — skills</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">cat skills.json</span>
+        </p>
+
+        <div class="term-box code-box" data-reveal>
+<pre><code>{
+  <span class="j-key">"languages"</span>: [<span class="j-str">"Go"</span>, <span class="j-str">"JavaScript"</span>, <span class="j-str">"TypeScript"</span>, <span class="j-str">"Kotlin"</span>],
+  <span class="j-key">"frameworks"</span>: [<span class="j-str">"Node.js"</span>, <span class="j-str">"NestJS"</span>],
+  <span class="j-key">"data"</span>: [<span class="j-str">"PostgreSQL"</span>, <span class="j-str">"Redis"</span>, <span class="j-str">"GraphQL"</span>],
+  <span class="j-key">"infra"</span>: [<span class="j-str">"AWS"</span>, <span class="j-str">"Google Cloud"</span>, <span class="j-str">"Kubernetes"</span>],
+  <span class="j-key">"tooling"</span>: [<span class="j-str">"Git"</span>, <span class="j-str">"GitHub"</span>]
+}</code></pre>
+        </div>
+
+        <div class="log-grid three">
+          <div class="log-card" data-reveal>
+            <span class="log-tag">$</span>
+            <h3>What I help with</h3>
+            <ul class="plain-list">
+              <li>API and microservice development</li>
+              <li>Legacy migration to modern backend services</li>
+              <li>Performance optimization and backend cleanup</li>
+              <li>Production deployments and rollout safety</li>
+              <li>Stakeholder collaboration and technical scoping</li>
+              <li>Small-team leadership when needed</li>
+            </ul>
+          </div>
+          <div class="log-card" data-reveal>
+            <span class="log-tag">$</span>
+            <h3>Background</h3>
+            <p><b>Education:</b> B.Tech Computer Science, NIIT University.</p>
+            <p><b>Volunteering:</b> Taught underprivileged students at a local school in Neemrana through Community Connect.</p>
+            <p><b>Working style:</b> Comfortable with agile and waterfall environments, direct client communication, and ambiguous product requirements.</p>
+          </div>
+          <div class="log-card" data-reveal>
+            <span class="log-tag">$</span>
+            <h3>Why contract me</h3>
+            <ul class="plain-list">
+              <li>Fast onboarding, minimal supervision needed</li>
+              <li>Comfortable owning a track end to end</li>
+              <li>Clear async communication for remote teams</li>
+              <li>Available now for new engagements</li>
+            </ul>
           </div>
         </div>
-      </div>
+      </section>
+
+      <!-- SERVICES -->
+      <section class="section" id="services">
+        <p class="section-kicker" data-reveal>// 05 — services</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">cat services.md</span>
+        </p>
+
+        <div class="log-grid two">
+          <div class="log-card" data-reveal>
+            <span class="log-tag">[primary]</span>
+            <h3>Contract backend engineering</h3>
+            <p>API and microservice development, migrations, performance work, and production ownership — embedded in your team, working in your stack.</p>
+          </div>
+          <div class="log-card" data-reveal>
+            <span class="log-tag">[also]</span>
+            <h3>Full enterprise software builds</h3>
+            <p>Through my own sole proprietorship, I also take on complete website and software solutions for enterprises — architecture, backend, frontend, and deployment — when a client needs a full build rather than backend engineering alone.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <p class="section-kicker" data-reveal>// 06 — contact</p>
+        <p class="prompt-line" data-reveal>
+          <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+          <span class="prompt-cmd">./contact.sh --run</span>
+        </p>
+
+        <div class="term-box contact-box" data-reveal>
+          <p class="hero-desc" style="margin-top:0;">
+            I am looking for new contract roles and consulting work. If you need someone to build APIs, migrate backend systems, improve performance, or take ownership of a backend track — reach out and I can share availability.
+          </p>
+          <div class="contact-output">
+            <p><span class="j-key">email</span>&nbsp;&nbsp;&nbsp;→ <a href="mailto:anand.fmwork@gmail.com">anand.fmwork@gmail.com</a></p>
+            <p><span class="j-key">phone</span>&nbsp;&nbsp;&nbsp;→ <a href="tel:+919560632752">+91 95606 32752</a></p>
+            <p><span class="j-key">linkedin</span> → <a href="https://www.linkedin.com/in/anankr/" target="_blank" rel="noopener">linkedin.com/in/anankr</a></p>
+            <p><span class="j-key">github</span>&nbsp;&nbsp;→ <a href="https://github.com/anand-panigrahi" target="_blank" rel="noopener">github.com/anand-panigrahi</a></p>
+            <p class="contact-status"># status: <span class="status-dot"></span> available for remote contracts</p>
+          </div>
+          <div class="hero-actions" style="margin-top:1.75rem;">
+            <a href="mailto:anand.fmwork@gmail.com" class="btn btn-solid">[ ./hire-me.sh ]</a>
+            <a href="./anand_panigrahi_resume.pdf" target="_blank" rel="noopener" class="btn">[ cat resume.pdf ]</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="term-footer">
+      <p class="prompt-line">
+        <span class="prompt-user">visitor@anand</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+        <span class="cursor-static">_</span>
+      </p>
+      <p class="footer-note"># © 2026 Anand Kumar Panigrahi — no frameworks, no build step, deployed on GitHub Pages</p>
     </footer>
 
-  </div> <!-- .site-wrap -->
+  </div><!-- .term-shell -->
 
-  <script src="js/jquery-3.3.1.min.js"></script>
-  <script src="js/jquery-ui.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.fancybox.min.js"></script>
-  <script src="js/jquery.sticky.js"></script>
-  <script src="js/isotope.pkgd.min.js"></script>
-
-  
   <script src="js/main.js"></script>
-    
-  </body>
+</body>
 </html>
