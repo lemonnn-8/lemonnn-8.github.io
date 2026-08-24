@@ -175,10 +175,12 @@
             <div class="commit-body">
               <p>DeepUp builds a handheld 3D scanning platform that lets civil engineering crews document underground utility and telecom network installations — its platform has been used to digitize 20,000+ km of networks. I work as a contract engineer within an 8-person backend team handling backend services and database infrastructure.</p>
               <ul>
-                <li>Migrating DeepUp's core platform from Kotlin to Go, and building new product features directly in Go</li>
+                <li>Migrating DeepUp's core platform from Kotlin to Go, writing unit tests for every method shipped</li>
                 <li>Worked with 2 other engineers to migrate the org's entire user management, RBAC, and project APIs — ~4,000 users, ~2,200 projects, 330 organizations</li>
+                <li>Built BackOffice 2.0, an internal tool for labeling map spline elements and running QA workflows on DBB (Digitale Baubegleitung) — consolidating previously separate databases into one, with zero data loss during migration</li>
+                <li>Built scanner-gatewayd (Go API gateway, Keycloak-backed OAuth2 over gRPC) and refactored vrsd's protobuf APIs with a hardware-serial-to-UUID resolver, enabling zero-downtime service migrations</li>
                 <li>Manage Kubernetes deployments with canary rollout strategies</li>
-                <li>Collaborate with a distributed team across Germany using TDD from concept to production</li>
+                <li>Review pull requests, carry on-call for production, and work directly with customer support to resolve issues</li>
               </ul>
             </div>
           </article>
@@ -238,7 +240,8 @@
             <p>Contract backend engineer migrating a 3D-scanning documentation platform from Kotlin to Go, including a full user management and RBAC rebuild.</p>
             <ul>
               <li>Migrated user, RBAC, and project APIs covering ~4,000 users across 330 organizations</li>
-              <li>Building new platform features directly in Go, within an 8-person backend team</li>
+              <li>Built BackOffice 2.0, an internal map-labeling and QA tool, consolidating databases with zero data loss</li>
+              <li>Built scanner-gatewayd and vrsd services for device authentication and zero-downtime migrations</li>
             </ul>
             <div class="tag-row"><span class="tag">go</span><span class="tag">kotlin</span><span class="tag">kubernetes</span></div>
           </article>
