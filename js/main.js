@@ -96,7 +96,7 @@
   var statusEl = document.getElementById('type-status');
 
   typeInto(nameEl, 'Anand Kumar Panigrahi', 35, function () {
-    typeInto(roleEl, 'Backend Engineer — Go · Node.js · PostgreSQL · Kubernetes · AWS · GCP', 14, function () {
+    typeInto(roleEl, 'Senior Backend Engineer — Go · PostgreSQL · gRPC · Kubernetes · AWS · GCP', 14, function () {
       if (statusEl) statusEl.textContent = 'available for contract work';
     });
   });
@@ -107,7 +107,7 @@
 
   var COMMANDS = {
     help: 'available commands: about, skills, experience, projects, services, contact, resume, github, linkedin, whoami, sudo hire me, clear',
-    whoami: 'Anand Kumar Panigrahi — backend engineer. Go, Node.js, PostgreSQL, Kubernetes, AWS, GCP.',
+    whoami: 'Anand Kumar Panigrahi — senior backend engineer. Go, PostgreSQL, gRPC, Kubernetes, AWS, GCP.',
     about: 'scrolling to #about ...',
     skills: 'scrolling to #skills ...',
     experience: 'scrolling to #experience ...',
